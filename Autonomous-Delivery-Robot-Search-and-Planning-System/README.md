@@ -175,7 +175,7 @@ The implementation includes tests for:
 
 The main implementation is located in:
 
-`Project_1_Delivery_Robot_Search_and_Planning.ipynb`
+`Delivery Robot Search and Planning.ipynb`
 
 The notebook contains:
 
