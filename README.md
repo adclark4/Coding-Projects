@@ -1,6 +1,6 @@
 # Coding Projects
 
-## 📌 Overview
+## Overview
 This repository is a collection of my **Python projects**, ranging from data analytics dashboards to small utility scripts.  
 It serves as a portfolio to showcase my skills in **data science, software engineering, and practical problem-solving**.  
 
@@ -8,9 +8,9 @@ The repo is organized into subfolders for larger projects and a `Misc` folder fo
 
 ---
 
-## 🚀 Featured Project
+## Featured Project
 
-### 📊 Starbucks Sales Analytics Dashboard
+### Starbucks Sales Analytics Dashboard
 - A **data analytics pipeline** that loads, cleans, and analyzes **synthetic Starbucks sales data**.  
 - Includes:
   - Data cleaning and validation
@@ -23,7 +23,7 @@ The repo is organized into subfolders for larger projects and a `Misc` folder fo
 
 ---
 
-## 🛠️ Miscellaneous Utilities
+## Miscellaneous Utilities
 
 These are smaller Python scripts exploring automation, file handling, and fun side projects:
 
@@ -59,7 +59,7 @@ These are smaller Python scripts exploring automation, file handling, and fun si
 
 ---
 
-## ▶️ How to Run
+## How to Run
 
 ### 1. Clone the repo
 ```bash
@@ -85,6 +85,6 @@ python "Bulk Substring Remover.py"
 
 ---
 
-## ✨ Author
+## Author
 **Anthony "AJ" Clark**  
 Intermediate Computer Science & Data Science Student | Passionate about Data Analytics & Visualization
