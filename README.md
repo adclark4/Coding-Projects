@@ -87,4 +87,4 @@ python "Bulk Substring Remover.py"
 
 ## Author
 **Anthony "AJ" Clark**  
-Intermediate Computer Science & Data Science Student | Passionate about Data Analytics & Visualization
+Computer Science & Data Science Graduate | Passionate about Data Analytics & Visualization
